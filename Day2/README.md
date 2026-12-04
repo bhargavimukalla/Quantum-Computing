@@ -37,7 +37,7 @@ In the uploaded Jupyter Notebook, we tested 6 fundamental math operations with *
 ## 5. First OpenQASM 3.0 Program (`First_QASM_code.qasm`)
 Using **IBM Quantum Composer**, we built our first basic quantum structure without adding any logic gates:
 
-![My First QASM Program](./My_First_QASM.png)
+![My First QASM Program](./My_First_QASM.jpeg)
 
 * Declared **2 qubits** (starting in the default `00` state) along with **2 classical bits**.
 * Connected the qubits directly to classical measurement, resulting in **`00` with 100% probability**.
